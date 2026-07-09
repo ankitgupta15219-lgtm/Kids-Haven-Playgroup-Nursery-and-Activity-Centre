@@ -1,0 +1,6 @@
+{
+  "name": "Kids Haven Playgroup, Nursery and Activity Centre",
+  "description": "Discover Kids Haven Playgroup, Nursery and Activity Centre in Sakchi, Jamshedpur—a joyful and engaging environment designed to support early learning, creativity and childhood development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
